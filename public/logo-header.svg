@@ -1,0 +1,20 @@
+<svg width="900" height="200" viewBox="0 0 900 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="200" fill="black"/>
+
+  <!-- EFS -->
+  <text x="50" y="120" font-size="90" fill="white" font-family="monospace" font-weight="bold">
+    EFS
+  </text>
+
+  <!-- Divider -->
+  <rect x="220" y="40" width="2" height="120" fill="#555"/>
+
+  <!-- Text -->
+  <text x="250" y="100" font-size="50" fill="white" font-family="sans-serif">
+    LunaPixel Labs
+  </text>
+
+  <text x="250" y="140" font-size="18" fill="#aaa" font-family="sans-serif">
+    BUILDING DIGITAL EXPERIENCES
+  </text>
+</svg>
